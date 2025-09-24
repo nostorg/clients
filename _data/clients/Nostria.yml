@@ -1,0 +1,51 @@
+alias: Nostria
+site: https://www.nostria.app/
+repo: https://github.com/nostria-app/nostria
+latest: 1.0.4
+purpose: Microblogging
+features:
+  webApp: ✅
+  windowsApp: ✅
+  linuxApp: ❌
+  macApp: ❌
+  iosApp: ❌
+  androidApp: ✅
+  integratedWallet: ❌
+  multipleAccounts: ✅
+  eventRelays: ❌
+  relayList: ✅
+  relayInfo: ✅
+  json: ✅
+  followHashtag: ❌
+  localFeeds: ✅
+  algorithmicFeeds: ✅
+  rebroadcast: ✅
+  machineTranslation: ❌
+  pushNotification: ✅
+  eventDeletion: ✅
+  zaps: ✅
+  reactions: ✅
+  customEmoji: ❌
+  microblogging: ✅
+  directMessage: ✅
+  chatrooms: ❌
+  communities: ❌
+  longform: ✅
+  report: ✅
+  mute: ✅
+  pins: ❌
+  bookmarks: ✅
+  badges: ✅
+  search: ❌
+  contentWarning: ✅
+  subjectTag: ✅
+  liveStreaming: ✅
+  liveStatus: ✅
+  classifieds: ❌
+  calendarEvents: 🟡
+  marketplaces: ❌
+  walletConnect: ✅
+  nostrConnect: ✅
+  mnemonicSeed: ❌
+  proofOfWork: ❌
+  relayReviews: 
